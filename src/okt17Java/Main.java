@@ -6,28 +6,25 @@ public class Main {
 		
         int age = 7;
         age = 14;
-        
+
+        byte b = 7;
         short s = 7;
-        
         long l = 7;
-        
         double d = 7.9D;
-        
         float f = 7.9F;
-        
         char c = 'A';
-        
         boolean hasHome = true;
 
+        System.out.println("age: " + age);
+        System.out.println("b: " + b);
+        System.out.println("s: " + s);
+        System.out.println("l: " + l);
+        System.out.println("d: " + d);
+        System.out.println("f: " + f);
+        System.out.println("c: " + c);
+        System.out.println("hasHome: " + hasHome);
+
         
-        System.out.println("age = " + age);
-        System.out.println("s = " + s);
-        System.out.println("l = " + l);
-        System.out.println("d = " + d);
-        System.out.println("f = " + f);
-        System.out.println("c = " + c);
-        
-        System.out.println("Java açar sözləri:");
         System.out.println("int");
         System.out.println("byte");
         System.out.println("short");
@@ -36,11 +33,9 @@ public class Main {
         System.out.println("float");
         System.out.println("char");
         System.out.println("boolean");
-        System.out.println("if");
         System.out.println("class");
+        System.out.println("public");
     }
-
-
-	}
+}
 
 
